@@ -1,10 +1,10 @@
 {
-  "version": "0.1.48",
-  "zipUrl": "https://raw.githubusercontent.com/cyrus227/wolf-mfd-releases/main/releases/wolf-mfd-v0.1.48.zip.b64",
+  "version": "0.1.49",
+  "zipUrl": "https://raw.githubusercontent.com/cyrus227/wolf-mfd-releases/main/releases/wolf-mfd-v0.1.49.zip.b64",
   "encoding": "base64",
-  "sha256": "68e86ef38f6a182c5bf3c7d629cab95d77020aaf9a4a9eff77d8efea12515d0c",
-  "size": 387675,
+  "sha256": "8a60fa3596e1c5b1126fbb7bc72fc51956073f8247076deb175b806468e88c56",
+  "size": 400202,
   "deletions": [],
   "dependenciesChanged": false,
-  "notes": "v0.1.48: website-tab income card above the website card (estimated income with labelled basis from last full-hour settlement / website return / top hourly rates, -- when no data; top measured contract rate; top playstyle rate). Bridge panel auto-collapses once connected (recent successful request/import), manual expand survives web polling and only re-collapses on a connected-state change. No dependency change."
+  "notes": "v0.1.49: fix updater restart (app closed after update but did not restart). Restart helper now waits for the full old process tree (Electron + children + dev.mjs/npm/launcher ancestors, pid+CreationDate checks, 45s timeout), the app only quits after the helper spawn is confirmed, and the new instance is launched explicitly via cmd /c Start Wolf MFD.bat in the project folder with retry. All steps log to userData/update-restart.log with personal paths redacted; if auto-restart cannot start, the app stays open and says to restart manually. No dependency change."
 }
