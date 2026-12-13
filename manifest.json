@@ -1,10 +1,10 @@
 {
-  "version": "0.1.47",
-  "zipUrl": "https://raw.githubusercontent.com/cyrus227/wolf-mfd-releases/main/releases/wolf-mfd-v0.1.47.zip.b64",
+  "version": "0.1.48",
+  "zipUrl": "https://raw.githubusercontent.com/cyrus227/wolf-mfd-releases/main/releases/wolf-mfd-v0.1.48.zip.b64",
   "encoding": "base64",
-  "sha256": "2a5011e5f6268433bf9791c0dc49ff486de9066c78dfb154f99306ee71f26e4c",
-  "size": 389965,
+  "sha256": "68e86ef38f6a182c5bf3c7d629cab95d77020aaf9a4a9eff77d8efea12515d0c",
+  "size": 387675,
   "deletions": [],
   "dependenciesChanged": false,
-  "notes": "v0.1.47: source updater (startup check, SHA-256 verify, backup previous version, one-click update and restart, rollback). First version with updater; apply this version once manually, future versions update in-app."
+  "notes": "v0.1.48: website-tab income card above the website card (estimated income with labelled basis from last full-hour settlement / website return / top hourly rates, -- when no data; top measured contract rate; top playstyle rate). Bridge panel auto-collapses once connected (recent successful request/import), manual expand survives web polling and only re-collapses on a connected-state change. No dependency change."
 }
